@@ -1,1 +1,2 @@
+xcodebuild clean
 xcodebuild -configuration Release

@@ -36,7 +36,7 @@ PluginConfiguration ADDPR(config) {
     arrsize(bootargDebug),
 	bootargBeta,
 	arrsize(bootargBeta),
-	KernelVersion::Mavericks,
+	KernelVersion::MountainLion,
 	KernelVersion::HighSierra,
 	[]() {
 		ath9k.init();

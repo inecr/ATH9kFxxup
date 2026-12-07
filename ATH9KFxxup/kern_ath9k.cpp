@@ -121,7 +121,7 @@ bool ATH9K::init() {
     // So that user can identify successful kext injection.
     SYSLOG("ATH9KFxxup", "Kext loaded. Patching will start now.\n");
 
-    if (getKernelVersion() >= KernelVersion::Mavericks) {
+    if (getKernelVersion() >= KernelVersion::Yosemite) {
         registerDelayStubPersonality();
     }
 
